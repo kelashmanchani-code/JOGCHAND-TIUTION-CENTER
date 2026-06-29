@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogchand Coaching Centre</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f9fa;
+color:#333;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+position:sticky;
+top:0;
+background:#fff;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.nav-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 0;
+}
+
+.logo img{
+height:80px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#001F7A;
+font-weight:600;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,31,122,.75),
+rgba(0,132,61,.70)),
+url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1600')
+center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:24px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:white;
+color:#001F7A;
+padding:14px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:80px 0;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#001F7A;
+}
+
+.about{
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+.teacher-card{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 3px 12px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.teacher-card img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+.classes{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.class-box{
+background:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.form-box{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 3px 12px rgba(0,0,0,.1);
+}
+
+.form-box input,
+.form-box textarea{
+width:100%;
+padding:14px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+.form-box button{
+width:100%;
+padding:15px;
+background:#00843D;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.map iframe{
+border-radius:12px;
+}
+
+footer{
+background:#001F7A;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:60px;
+height:60px;
+background:#25D366;
+color:white;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+}
+
+@media(max-width:768px){
+
+.nav-container{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+text-align:center;
+gap:12px;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav-container">
+
+<div class="logo">
+<img src="logo.png" alt="Jogchand Coaching Centre">
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#teacher">Teacher</a></li>
+<li><a href="#admission">Admission</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+</div>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>Jogchand Coaching Centre</h1>
+<p>Learning Today, Leading Tomorrow</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2>About Us</h2>
+
+<div class="about">
+<p>
+Jogchand Coaching Centre provides quality education for students from Class 1 to Class 8. We focus on academic excellence, confidence building, discipline and strong educational foundations.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="teacher">
+<div class="container">
+
+<h2>Meet Our Teacher</h2>
+
+<div class="teacher-card">
+
+<h3>Santosh Kumar Meghwar</h3>
+
+<p>
+Primary School Teacher (PST), School Education & Literacy Department, Government of Sindh.
+</p>
+
+<p>
+Dedicated educator committed to helping students achieve academic success through quality teaching and personal guidance.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<h2>Classes Offered</h2>
+
+<div class="classes">
+<div class="class-box">Class 1</div>
+<div class="class-box">Class 2</div>
+<div class="class-box">Class 3</div>
+<div class="class-box">Class 4</div>
+<div class="class-box">Class 5</div>
+<div class="class-box">Class 6</div>
+<div class="class-box">Class 7</div>
+<div class="class-box">Class 8</div>
+</div>
+
+</div>
+</section>
+
+<section id="admission">
+<div class="container">
+
+<h2>Online Admission Form</h2>
+
+<div class="form-box">
+
+<form>
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="text" placeholder="Father Name" required>
+
+<input type="text" placeholder="Class" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<textarea rows="4" placeholder="Address"></textarea>
+
+<button type="submit">Submit Admission Request</button>
+
+</form>
+
+</div>
+
+</div>
+</section>
+
+<section class="map">
+<div class="container">
+
+<h2>Our Location</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=25.3063403,69.4585346&z=15&output=embed"
+width="100%"
+height="450"
+style="border:0;"
+loading="lazy">
+</iframe>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<h2>Contact Us</h2>
+
+<p><strong>Phone:</strong> +92 313 3399022</p>
+
+<p><strong>Location:</strong> Samaro Road, Umerkot, Sindh, Pakistan</p>
+
+<p><strong>Teacher:</strong> Santosh Kumar Meghwar</p>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Jogchand Coaching Centre | All Rights Reserved</p>
+</footer>
+
+<a href="https://wa.me/923133399022" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
